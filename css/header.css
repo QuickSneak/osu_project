@@ -1,0 +1,138 @@
+.header-nav {
+            position: sticky;
+            top: 0;
+            background-color: #084B83;
+            z-index: 9998;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .project-title {
+            color: white;
+            font-size: 24px;
+            font-weight: bold;
+            text-decoration: none;
+            margin: 0;
+        }
+        
+        .home-link {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: 500;
+            transition: color 0.3s ease;
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        
+        .home-link:hover {
+            color: #42BFDD;
+        }
+        
+        /* User menu styling - inherit from main CSS */
+        .user-menu-container {
+            position: relative;
+            display: inline-block;
+        }
+        
+        .user-profile {
+            width: 35px;
+            height: auto;
+            cursor: pointer;
+            border: 2px solid transparent;
+            border-radius: 50%;
+            transition: border-color 0.2s ease-in-out;
+        }
+        
+        .user-profile:hover {
+            border-color: #42BFDD;
+        }
+        
+        /* Dropdown styling */
+        .dropdown-menu {
+            min-width: 200px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+            border: 1px solid rgba(0, 0, 0, 0.1);
+            padding: 0.5rem 0;
+        }
+        
+        .dropdown-header {
+            color: #6c757d;
+            font-size: 0.875rem;
+            font-weight: 600;
+            padding: 0.5rem 1rem;
+            margin-bottom: 0;
+        }
+        
+        .dropdown-item {
+            padding: 0.5rem 1rem;
+            font-size: 0.9rem;
+            transition: all 0.2s ease-in-out;
+        }
+        
+        .dropdown-item:hover {
+            background-color: #f8f9fa;
+            color: #495057;
+        }
+        
+        /* Logout button special styling */
+        .dropdown-item.logout-btn {
+            color: #dc3545;
+        }
+        
+        .dropdown-item.logout-btn:hover {
+            background-color: #f8d7da;
+            color: #721c24;
+        }
+        
+        /* Dark mode support */
+        body.dark-mode .header-nav {
+            background-color: #292929;
+        }
+        
+        body.dark-mode .dropdown-menu {
+            background-color: #343a40;
+            border-color: #495057;
+        }
+        
+        body.dark-mode .dropdown-header {
+            color: #adb5bd;
+        }
+        
+        body.dark-mode .dropdown-item {
+            color: #f8f9fa;
+        }
+        
+        body.dark-mode .dropdown-item:hover {
+            background-color: #495057;
+            color: #fff;
+        }
+        
+        body.dark-mode .dropdown-item.logout-btn:hover {
+            background-color: #722d37;
+        }
+        
+        /* Responsive design */
+        @media (max-width: 768px) {
+            .header-nav {
+                padding: 1rem;
+            }
+            
+            .project-title {
+                font-size: 20px;
+            }
+            
+            .home-link {
+                font-size: 16px;
+            }
+            
+            .dropdown-menu {
+                min-width: 180px;
+                right: 0;
+                left: auto;
+            }
+        }

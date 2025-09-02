@@ -1,0 +1,28 @@
+
+        .password-strength {
+            margin-top: 5px;
+            height: 5px;
+            transition: all 0.3s;
+        }
+        .form-section {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+        .accounts-table {
+            background: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #084B83;
+            margin-bottom: 20px;
+        }
+        .btn-primary {
+            background-color: #084B83;
+            border-color: #084B83;
+        }
+        .btn-primary:hover {
+            background-color: #063e6e;
+            border-color: #063e6e;
+        }

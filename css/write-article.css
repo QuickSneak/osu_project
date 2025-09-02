@@ -1,0 +1,317 @@
+.article-form-container {
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            padding: 2rem;
+            margin: 2rem auto;
+            max-width: 900px;
+        }
+
+        .form-header {
+            text-align: center;
+            margin-bottom: 2rem;
+            padding-bottom: 1rem;
+            border-bottom: 2px solid #f0f0f0;
+        }
+
+        .form-header h1 {
+            color: #2c3e50;
+            margin-bottom: 0.5rem;
+            font-size: 2.2rem;
+        }
+
+        .form-header h1 i {
+            color: #3498db;
+            margin-right: 0.5rem;
+        }
+
+        .form-subtitle {
+            color: #7f8c8d;
+            font-size: 1.1rem;
+            margin: 0;
+        }
+
+        .form-section {
+            margin-bottom: 2rem;
+        }
+
+        .section-title {
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+            font-size: 1.4rem;
+        }
+
+        .section-title i {
+            color: #3498db;
+            margin-right: 0.5rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 0.5rem;
+            font-size: 1.1rem;
+        }
+
+        .form-group label i {
+            color: #3498db;
+            margin-right: 0.5rem;
+        }
+
+        .form-group input[type="text"] {
+            width: 100%;
+            padding: 0.75rem;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-group input[type="text"]:focus {
+            border-color: #3498db;
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.1);
+        }
+
+        /* Image Upload Styling */
+        .image-upload-container {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 1rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+
+        .image-upload-label {
+            display: block;
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 0.3rem;
+            font-size: 1rem;
+        }
+
+        .image-upload-label i {
+            color: #e74c3c;
+            margin-right: 0.3rem;
+            font-size: 0.9rem;
+        }
+
+        .additional-images-group .image-upload-label i {
+            color: #27ae60;
+        }
+
+        .image-help-text {
+            display: block;
+            font-size: 0.8rem;
+            color: #7f8c8d;
+            font-weight: normal;
+            margin-top: 0.1rem;
+        }
+
+        .custom-file-upload {
+            position: relative;
+            margin-bottom: 0.5rem;
+        }
+
+        .custom-file-upload input[type="file"] {
+            position: absolute;
+            left: -9999px;
+        }
+
+        .file-upload-btn {
+            display: inline-block;
+            padding: 0.6rem 1rem;
+            background: linear-gradient(135deg, #3498db, #2980b9);
+            color: white;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: 600;
+            text-align: center;
+            border: none;
+            min-width: 150px;
+            font-size: 0.9rem;
+        }
+
+        .additional-upload .file-upload-btn {
+            background: linear-gradient(135deg, #27ae60, #219a52);
+        }
+
+        .file-upload-btn:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .file-upload-btn i {
+            margin-right: 0.3rem;
+            font-size: 1rem;
+        }
+
+        .file-info {
+            margin-top: 0.3rem;
+            padding: 0.3rem 0.5rem;
+            background: #d4edda;
+            color: #155724;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            display: none;
+        }
+
+        .file-info.active {
+            display: block;
+        }
+
+        .file-info i {
+            color: #28a745;
+            margin-right: 0.3rem;
+        }
+
+        /* Image Preview Styling */
+        .image-preview-container, .image-preview-grid {
+            margin-top: 0.5rem;
+        }
+
+        .image-preview-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
+            gap: 0.5rem;
+        }
+
+        .image-preview-item {
+            position: relative;
+            border-radius: 6px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .image-preview-item img {
+            width: 100%;
+            height: 80px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .image-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+            color: white;
+            padding: 0.2rem;
+            font-size: 0.7rem;
+            text-align: center;
+        }
+
+        /* Existing Images Styling */
+        .existing-image-preview {
+            margin-top: 0.5rem;
+            position: relative;
+            display: inline-block;
+            border-radius: 6px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .existing-image-preview img {
+            width: 120px;
+            height: 80px;
+            object-fit: cover;
+        }
+
+        .existing-images-grid {
+            margin-top: 0.5rem;
+        }
+
+        .existing-images-title {
+            color: #2c3e50;
+            margin-bottom: 0.5rem;
+            font-size: 0.9rem;
+        }
+
+        .image-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
+            gap: 0.5rem;
+        }
+
+        .existing-image-item {
+            position: relative;
+            border-radius: 6px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .existing-image-item img {
+            width: 100%;
+            height: 60px;
+            object-fit: cover;
+        }
+
+        /* Form Actions */
+        .form-actions {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            margin-top: 2rem;
+            padding-top: 1.5rem;
+            border-top: 2px solid #f0f0f0;
+        }
+
+        .btn {
+            padding: 0.75rem 1.5rem;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #e74c3c, #c0392b);
+            color: white;
+        }
+
+        .btn-secondary {
+            background: linear-gradient(135deg, #95a5a6, #7f8c8d);
+            color: white;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+            /* Responsive Design */
+            @media (max-width: 768px) {
+                .article-form-container {
+                    margin: 1rem;
+                    padding: 1rem;
+                }
+
+                .form-actions {
+                    flex-direction: column;
+                }
+
+                .image-preview-grid {
+                    grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
+                }
+
+                .image-upload-container {
+                    grid-template-columns: 1fr;
+                    gap: 0.5rem;
+                }
+            }
